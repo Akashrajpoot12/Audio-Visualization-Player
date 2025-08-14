@@ -29,9 +29,9 @@ audio-visualization-player/
 ### Steps
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/audio-visualization-player.git
-   ```
-2. Navigate to the project directory:
+[   git clone https://github.com/your-username/audio-visualization-player.git
+[](https://github.com/Akashrajpoot12/Audio-Visualization-Player/blob/main/README.markdown)   ```
+](https://github.com/Akashrajpoot12/Audio-Visualization-Player/blob/main/index.html)2. Navigate to the project directory:
    ```bash
    cd audio-visualization-player
    ```
@@ -75,3 +75,10 @@ This project is released under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Release History
 - **August 14, 2025**: Initial public release with core features.
+
+
+  looks
+-  <img width="1869" height="927" alt="image" src="https://github.com/user-attachments/assets/b76d2b1a-770a-4b68-a54c-e27ee7cc0db0" />
+<img width="1907" height="927" alt="Screenshot 2025-08-14 100445" src="https://github.com/user-attachments/assets/0921af2c-f67c-4d0f-8312-c5c499ed92a1" />
+<img width="1895" height="860" alt="Screenshot 2025-08-14 100420" src="https://github.com/user-attachments/assets/f157c16d-653d-48cc-8c1c-72881c4b1b4b" />
+
